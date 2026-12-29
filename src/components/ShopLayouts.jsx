@@ -216,7 +216,7 @@ export function ContactZone({ position }) {
 
             <Label
                 title="Contact Uplink"
-                subtitle="omichauhan427@gmail.com\ngithub.com/omichauhan-lgtm · linkedin.com/in/omii-chauhan"
+                subtitle="omiichauhan.work@gmail.com\ngithub.com/omichauhan-lgtm · linkedin.com/in/omii-chauhan"
                 position={[0, 7, 0]}
             />
         </group>
