@@ -20,7 +20,7 @@ export const cityData = [
         title: 'LANGGRAPH',
         subtitle: 'Open Source Contributor · langchain-ai (Jul 2026 – Present)',
         desc: 'Patched a critical event-loop freezing bug in ToolNode.ainvoke() caused by silent MCP SSE read timeouts using configurable asyncio.wait_for wrappers (PR #8357). Resolved state-channel compilation in binop.py and _fields.py to preserve Pydantic default_factory values with annotated reducers (PR #8361, Issue #5225).',
-        stats: ['PR #8357 Merged', 'PR #8361 Merged', 'Python asyncio', 'MCP Tooling'],
+        stats: ['PR #8357', 'PR #8361', 'Python asyncio', 'MCP Tooling'],
         pos: { x: 16, y: 3, z: 6 },
         color: '#06b6d4',
         links: [
